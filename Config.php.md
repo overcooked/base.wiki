@@ -1,6 +1,6 @@
 ## Config.php Documentation
 
-A config class was created to easily extract the values from the config global variable. The values include information about the MySQL Database, the names of session and cookie variables, and other global values that may be used anywhere throughout the program.
+The Config class was created to easily extract the values from the config global variable. The values include information about the MySQL Database, the names of session and cookie variables, and other global values that may be used anywhere throughout the program.
 ***
 
 public static function **********************get($path = null)**********************
